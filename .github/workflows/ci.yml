@@ -9,6 +9,6 @@ jobs:
         with:
           python-version: '3.9'
       - name: Compile check
-        run: python3 -m py_compile ModelSpend.py
+        run: python3 -m py_compile modelspend.py
       - name: Smoke test (--help)
-        run: python3 ModelSpend.py --help
+        run: python3 modelspend.py --help
